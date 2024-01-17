@@ -15,3 +15,7 @@ Tagging(mentioning) the bot trigger a reply message with content "There is no se
 ### Random quote
 
 Typing "/quote"(slash command) triggers a reply message with a random bitcoin related quote, currently stored at https://github.com/yumerov/maxi-bot/blob/develop/data/quotes.php.
+
+### Random gif
+
+Typing "/gif"(slash command) triggers a reply message with a random bitcoin related gif, currently stored at https://github.com/yumerov/maxi-bot/blob/develop/data/gifs.php.
