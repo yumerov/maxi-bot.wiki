@@ -1,0 +1,9 @@
+## Purpose
+
+Maxi bot is a tailor-made discord bot created for a small bitcoin community and its features are entertainment focused.
+
+## Features
+
+### Good morning
+
+If the sent message contains strings like 'доброутро' or 'морнинг' after removing the case sensitivity and spaces, then the bot reacts with a coffee emoji(☕). Its purpose is to create interactivity inside the community and create its health check - the more good morning messages and reactions the stronger community.
